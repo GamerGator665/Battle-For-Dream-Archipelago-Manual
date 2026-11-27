@@ -1,0 +1,4257 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+  "data": [
+    {
+      "name": "BFDI 1a Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDI 1a Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDI 1a Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDI 1b Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:1|"
+    },
+    {
+      "name": "BFDI 1b Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:1|"
+    },
+    {
+      "name": "BFDI 1b Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:1|"
+    },
+    {
+      "name": "BFDI 2 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:2|"
+    },
+    {
+      "name": "BFDI 2 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:2|"
+    },
+    {
+      "name": "BFDI 2 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:2|"
+    },
+    {
+      "name": "BFDI 2 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:2|"
+    },
+    {
+      "name": "BFDI 3 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:3|"
+    },
+    {
+      "name": "BFDI 3 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:3|"
+    },
+    {
+      "name": "BFDI 3 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:3|"
+    },
+    {
+      "name": "BFDI 3 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:3|"
+    },
+    {
+      "name": "BFDI 4 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:4|"
+    },
+    {
+      "name": "BFDI 4 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:4|"
+    },
+    {
+      "name": "BFDI 4 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:4|"
+    },
+    {
+      "name": "BFDI 4 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:4|"
+    },
+    {
+      "name": "BFDI 5 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:5|"
+    },
+    {
+      "name": "BFDI 5 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:5|"
+    },
+    {
+      "name": "BFDI 5 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:5|"
+    },
+    {
+      "name": "BFDI 5 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:5|"
+    },
+    {
+      "name": "BFDI 6 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:6|"
+    },
+    {
+      "name": "BFDI 6 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:6|"
+    },
+    {
+      "name": "BFDI 6 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:6|"
+    },
+    {
+      "name": "BFDI 6 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:6|"
+    },
+    {
+      "name": "BFDI 7 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:7|"
+    },
+    {
+      "name": "BFDI 7 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:7|"
+    },
+    {
+      "name": "BFDI 7 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:7|"
+    },
+    {
+      "name": "BFDI 7 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:7|"
+    },
+    {
+      "name": "BFDI 8 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:8|"
+    },
+    {
+      "name": "BFDI 8 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:8|"
+    },
+    {
+      "name": "BFDI 8 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:8|"
+    },
+    {
+      "name": "BFDI 8 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:8|"
+    },
+    {
+      "name": "BFDI 9 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:9|"
+    },
+    {
+      "name": "BFDI 9 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:9|"
+    },
+    {
+      "name": "BFDI 9 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:9|"
+    },
+    {
+      "name": "BFDI 9 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:9|"
+    },
+    {
+      "name": "BFDI 10 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:10|"
+    },
+    {
+      "name": "BFDI 10 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:10|"
+    },
+    {
+      "name": "BFDI 10 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:10|"
+    },
+    {
+      "name": "BFDI 10 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:10|"
+    },
+    {
+      "name": "BFDI 11 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:11|"
+    },
+    {
+      "name": "BFDI 11 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:11|"
+    },
+    {
+      "name": "BFDI 11 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:11|"
+    },
+    {
+      "name": "BFDI 11 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:11|"
+    },
+    {
+      "name": "BFDI 12 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:12|"
+    },
+    {
+      "name": "BFDI 12 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:12|"
+    },
+    {
+      "name": "BFDI 12 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:12|"
+    },
+    {
+      "name": "BFDI 12 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:12|"
+    },
+    {
+      "name": "BFDI 13 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:13|"
+    },
+    {
+      "name": "BFDI 13 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:13|"
+    },
+    {
+      "name": "BFDI 13 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:13|"
+    },
+    {
+      "name": "BFDI 13 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:13|"
+    },
+    {
+      "name": "BFDI 14 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:14|"
+    },
+    {
+      "name": "BFDI 14 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:14|"
+    },
+    {
+      "name": "BFDI 14 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:14|"
+    },
+    {
+      "name": "BFDI 14 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:14|"
+    },
+    {
+      "name": "BFDI 15 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:15|"
+    },
+    {
+      "name": "BFDI 15 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:15|"
+    },
+    {
+      "name": "BFDI 15 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:15|"
+    },
+    {
+      "name": "BFDI 15 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:15|"
+    },
+    {
+      "name": "BFDI 16 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:16|"
+    },
+    {
+      "name": "BFDI 16 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:16|"
+    },
+    {
+      "name": "BFDI 16 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:16|"
+    },
+    {
+      "name": "BFDI 16 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:16|"
+    },
+    {
+      "name": "BFDI 17 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:17|"
+    },
+    {
+      "name": "BFDI 17 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:17|"
+    },
+    {
+      "name": "BFDI 17 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:17|"
+    },
+    {
+      "name": "BFDI 17 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:17|"
+    },
+    {
+      "name": "BFDI 18 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:18|"
+    },
+    {
+      "name": "BFDI 18 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:18|"
+    },
+    {
+      "name": "BFDI 18 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:18|"
+    },
+    {
+      "name": "BFDI 18 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:18|"
+    },
+    {
+      "name": "BFDI 19 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:19|"
+    },
+    {
+      "name": "BFDI 19 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:19|"
+    },
+    {
+      "name": "BFDI 19 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:19|"
+    },
+    {
+      "name": "BFDI 19 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:19|"
+    },
+    {
+      "name": "BFDI 20 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:20|"
+    },
+    {
+      "name": "BFDI 20 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:20|"
+    },
+    {
+      "name": "BFDI 20 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:20|"
+    },
+    {
+      "name": "BFDI 20 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:20|"
+    },
+    {
+      "name": "BFDI 21 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:21|"
+    },
+    {
+      "name": "BFDI 21 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:21|"
+    },
+    {
+      "name": "BFDI 21 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:21|"
+    },
+    {
+      "name": "BFDI 21 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:21|"
+    },
+    {
+      "name": "BFDI 22 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:22|"
+    },
+    {
+      "name": "BFDI 22 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:22|"
+    },
+    {
+      "name": "BFDI 22 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:22|"
+    },
+    {
+      "name": "BFDI 22 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:22|"
+    },
+    {
+      "name": "BFDI 23 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:23|"
+    },
+    {
+      "name": "BFDI 23 Challenge Start",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:23|"
+    },
+    {
+      "name": "BFDI 23 Challenge End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:23|"
+    },
+    {
+      "name": "BFDI 23 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:23|"
+    },
+    {
+      "name": "BFDI 24 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:24|"
+    },
+    {
+      "name": "BFDI 24 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:24|"
+    },
+    {
+      "name": "BFDI 25 Cake At Stake",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:25|"
+    },
+    {
+      "name": "BFDI 25 Video End",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "|Progressive BFDI Episode:25|",
+      "victory": true
+    },
+    {
+      "name": "BFDIA 1 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDIA 1 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDIA 1 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDIA 2 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:1|"
+    },
+    {
+      "name": "BFDIA 2 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:1|"
+    },
+    {
+      "name": "BFDIA 2 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:1|"
+    },
+    {
+      "name": "BFDIA 2 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:1|"
+    },
+    {
+      "name": "BFDIA 3 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:2|"
+    },
+    {
+      "name": "BFDIA 3 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:2|"
+    },
+    {
+      "name": "BFDIA 3 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:2|"
+    },
+    {
+      "name": "BFDIA 3 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:2|"
+    },
+    {
+      "name": "BFDIA 4 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:3|"
+    },
+    {
+      "name": "BFDIA 4 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:3|"
+    },
+    {
+      "name": "BFDIA 4 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:3|"
+    },
+    {
+      "name": "BFDIA 4 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:3|"
+    },
+    {
+      "name": "BFDIA 5a Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:4|"
+    },
+    {
+      "name": "BFDIA 5a Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:4|"
+    },
+    {
+      "name": "BFDIA 5a Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:4|"
+    },
+    {
+      "name": "BFDIA 5c Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:5|"
+    },
+    {
+      "name": "BFDIA 5d Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:6|"
+    },
+    {
+      "name": "BFDIA 5e Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:7|"
+    },
+    {
+      "name": "BFDIA 5e Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:7|"
+    },
+    {
+      "name": "BFDIA 6 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:8|"
+    },
+    {
+      "name": "BFDIA 6 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:8|"
+    },
+    {
+      "name": "BFDIA 6 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:8|"
+    },
+    {
+      "name": "BFDIA 6 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:8|"
+    },
+    {
+      "name": "BFDIA 7 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:9|"
+    },
+    {
+      "name": "BFDIA 7 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:9|"
+    },
+    {
+      "name": "BFDIA 7 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:9|"
+    },
+    {
+      "name": "BFDIA 7 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:9|"
+    },
+    {
+      "name": "BFDIA 8 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:10|"
+    },
+    {
+      "name": "BFDIA 8 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:10|"
+    },
+    {
+      "name": "BFDIA 8 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:10|"
+    },
+    {
+      "name": "BFDIA 8 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:10|"
+    },
+    {
+      "name": "BFDIA 9 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:11|"
+    },
+    {
+      "name": "BFDIA 9 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:11|"
+    },
+    {
+      "name": "BFDIA 9 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:11|"
+    },
+    {
+      "name": "BFDIA 9 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:11|"
+    },
+    {
+      "name": "BFDIA 10 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:12|"
+    },
+    {
+      "name": "BFDIA 10 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:12|"
+    },
+    {
+      "name": "BFDIA 10 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:12|"
+    },
+    {
+      "name": "BFDIA 10 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:12|"
+    },
+    {
+      "name": "BFDIA 11 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:13|"
+    },
+    {
+      "name": "BFDIA 11 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:13|"
+    },
+    {
+      "name": "BFDIA 11 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:13|"
+    },
+    {
+      "name": "BFDIA 11 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:13|"
+    },
+    {
+      "name": "BFDIA 12 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:14|"
+    },
+    {
+      "name": "BFDIA 12 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:14|"
+    },
+    {
+      "name": "BFDIA 12 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:14|"
+    },
+    {
+      "name": "BFDIA 12 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:14|"
+    },
+    {
+      "name": "BFDIA 13 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:15|"
+    },
+    {
+      "name": "BFDIA 14 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:16|"
+    },
+    {
+      "name": "BFDIA 14 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:16|"
+    },
+    {
+      "name": "BFDIA 14 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:16|"
+    },
+    {
+      "name": "BFDIA 14 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:16|"
+    },
+    {
+      "name": "BFDIA 15 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:17|"
+    },
+    {
+      "name": "BFDIA 15 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:17|"
+    },
+    {
+      "name": "BFDIA 15 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:17|"
+    },
+    {
+      "name": "BFDIA 15 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:17|"
+    },
+    {
+      "name": "BFDIA 16 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:18|"
+    },
+    {
+      "name": "BFDIA 16 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:18|"
+    },
+    {
+      "name": "BFDIA 16 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:18|"
+    },
+    {
+      "name": "BFDIA 16 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:18|"
+    },
+    {
+      "name": "BFDIA 17 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:19|"
+    },
+    {
+      "name": "BFDIA 17 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:19|"
+    },
+    {
+      "name": "BFDIA 17 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:19|"
+    },
+    {
+      "name": "BFDIA 17 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:19|"
+    },
+    {
+      "name": "BFDIA 18 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:20|"
+    },
+    {
+      "name": "BFDIA 18 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:20|"
+    },
+    {
+      "name": "BFDIA 18 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:20|"
+    },
+    {
+      "name": "BFDIA 18 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:20|"
+    },
+    {
+      "name": "BFDIA 19 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:21|"
+    },
+    {
+      "name": "BFDIA 19 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:21|"
+    },
+    {
+      "name": "BFDIA 19 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:21|"
+    },
+    {
+      "name": "BFDIA 19 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:21|"
+    },
+    {
+      "name": "BFDIA 20 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:22|"
+    },
+    {
+      "name": "BFDIA 20 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:22|"
+    },
+    {
+      "name": "BFDIA 20 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:22|"
+    },
+    {
+      "name": "BFDIA 20 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:22|"
+    },
+    {
+      "name": "BFDIA 21 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:23|"
+    },
+    {
+      "name": "BFDIA 21 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:23|"
+    },
+    {
+      "name": "BFDIA 22 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:24|"
+    },
+    {
+      "name": "BFDIA 22 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:24|"
+    },
+    {
+      "name": "BFDIA 22 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:24|"
+    },
+    {
+      "name": "BFDIA 22 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:24|"
+    },
+    {
+      "name": "BFDIA 23 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:25|"
+    },
+    {
+      "name": "BFDIA 23 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:25|"
+    },
+    {
+      "name": "BFDIA 23 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:25|"
+    },
+    {
+      "name": "BFDIA 23 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:25|"
+    },
+    {
+      "name": "BFDIA 24 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:26|"
+    },
+    {
+      "name": "BFDIA 24 Challenge Start",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:26|"
+    },
+    {
+      "name": "BFDIA 24 Challenge End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:26|"
+    },
+    {
+      "name": "BFDIA 24 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:26|"
+    },
+    {
+      "name": "BFDIA 25 Cake At Stake",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:27|"
+    },
+    {
+      "name": "BFDIA 25 Video End",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "|Progressive BFDIA Episode:27|",
+      "victory": true
+    },
+    {
+      "name": "IDFB 1 Video End",
+      "region": "IDFB",
+      "category": [
+        "IDFB"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFB 1 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFB 1 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFB 1 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFB 1 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFB 2 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:1|"
+    },
+    {
+      "name": "BFB 2 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:1|"
+    },
+    {
+      "name": "BFB 2 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:1|"
+    },
+    {
+      "name": "BFB 2 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:1|"
+    },
+    {
+      "name": "BFB 3 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:2|"
+    },
+    {
+      "name": "BFB 3 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:2|"
+    },
+    {
+      "name": "BFB 3 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:2|"
+    },
+    {
+      "name": "BFB 3 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:2|"
+    },
+    {
+      "name": "BFB 4 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:3|"
+    },
+    {
+      "name": "BFB 4 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:3|"
+    },
+    {
+      "name": "BFB 4 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:3|"
+    },
+    {
+      "name": "BFB 4 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:3|"
+    },
+    {
+      "name": "BFB 5 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:4|"
+    },
+    {
+      "name": "BFB 5 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:4|"
+    },
+    {
+      "name": "BFB 5 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:4|"
+    },
+    {
+      "name": "BFB 5 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:4|"
+    },
+    {
+      "name": "BFB 6 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:5|"
+    },
+    {
+      "name": "BFB 6 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:5|"
+    },
+    {
+      "name": "BFB 6 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:5|"
+    },
+    {
+      "name": "BFB 6 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:5|"
+    },
+    {
+      "name": "BFB 7 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:6|"
+    },
+    {
+      "name": "BFB 7 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:6|"
+    },
+    {
+      "name": "BFB 7 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:6|"
+    },
+    {
+      "name": "BFB 7 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:6|"
+    },
+    {
+      "name": "BFB 8 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:7|"
+    },
+    {
+      "name": "BFB 8 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:7|"
+    },
+    {
+      "name": "BFB 8 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:7|"
+    },
+    {
+      "name": "BFB 8 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:7|"
+    },
+    {
+      "name": "BFB 9 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:8|"
+    },
+    {
+      "name": "BFB 9 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:8|"
+    },
+    {
+      "name": "BFB 9 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:8|"
+    },
+    {
+      "name": "BFB 9 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:8|"
+    },
+    {
+      "name": "BFB 10 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:9|"
+    },
+    {
+      "name": "BFB 10 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:9|"
+    },
+    {
+      "name": "BFB 11 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:10|"
+    },
+    {
+      "name": "BFB 11 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:10|"
+    },
+    {
+      "name": "BFB 11 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:10|"
+    },
+    {
+      "name": "BFB 11 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:10|"
+    },
+    {
+      "name": "BFB 12 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:11|"
+    },
+    {
+      "name": "BFB 12 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:11|"
+    },
+    {
+      "name": "BFB 12 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:11|"
+    },
+    {
+      "name": "BFB 12 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:11|"
+    },
+    {
+      "name": "BFB 13 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:12|"
+    },
+    {
+      "name": "BFB 13 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:12|"
+    },
+    {
+      "name": "BFB 13 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:12|"
+    },
+    {
+      "name": "BFB 13 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:12|"
+    },
+    {
+      "name": "BFB 14 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:13|"
+    },
+    {
+      "name": "BFB 14 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:13|"
+    },
+    {
+      "name": "BFB 14 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:13|"
+    },
+    {
+      "name": "BFB 15 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:14|"
+    },
+    {
+      "name": "BFB 15 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:14|"
+    },
+    {
+      "name": "BFB 15 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:14|"
+    },
+    {
+      "name": "BFB 16 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:15|"
+    },
+    {
+      "name": "BFB 16 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:15|"
+    },
+    {
+      "name": "BFB 17 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:16|"
+    },
+    {
+      "name": "BFB 17 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:16|"
+    },
+    {
+      "name": "BFB 17 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:16|"
+    },
+    {
+      "name": "BFB 18 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:17|"
+    },
+    {
+      "name": "BFB 18 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:17|"
+    },
+    {
+      "name": "BFB 18 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:17|"
+    },
+    {
+      "name": "BFB 18 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:17|"
+    },
+    {
+      "name": "BFB 19 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:18|"
+    },
+    {
+      "name": "BFB 19 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:18|"
+    },
+    {
+      "name": "BFB 19 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:18|"
+    },
+    {
+      "name": "BFB 19 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:18|"
+    },
+    {
+      "name": "BFB 20 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:19|"
+    },
+    {
+      "name": "BFB 20 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:19|"
+    },
+    {
+      "name": "BFB 20 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:19|"
+    },
+    {
+      "name": "BFB 20 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:19|"
+    },
+    {
+      "name": "BFB 21 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:20|"
+    },
+    {
+      "name": "BFB 21 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:20|"
+    },
+    {
+      "name": "BFB 21 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:20|"
+    },
+    {
+      "name": "BFB 21 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:20|"
+    },
+    {
+      "name": "BFB 22 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:21|"
+    },
+    {
+      "name": "BFB 22 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:21|"
+    },
+    {
+      "name": "BFB 22 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:21|"
+    },
+    {
+      "name": "BFB 22 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:21|"
+    },
+    {
+      "name": "BFB 23 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:22|"
+    },
+    {
+      "name": "BFB 23 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:22|"
+    },
+    {
+      "name": "BFB 23 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:22|"
+    },
+    {
+      "name": "BFB 23 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:22|"
+    },
+    {
+      "name": "BFB 24 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:23|"
+    },
+    {
+      "name": "BFB 24 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:23|"
+    },
+    {
+      "name": "BFB 24 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:23|"
+    },
+    {
+      "name": "BFB 24 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:23|"
+    },
+    {
+      "name": "BFB 25 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:24|"
+    },
+    {
+      "name": "BFB 25 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:24|"
+    },
+    {
+      "name": "BFB 25 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:24|"
+    },
+    {
+      "name": "BFB 25 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:24|"
+    },
+    {
+      "name": "BFB 26 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:25|"
+    },
+    {
+      "name": "BFB 26 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:25|"
+    },
+    {
+      "name": "BFB 26 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:25|"
+    },
+    {
+      "name": "BFB 26 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:25|"
+    },
+    {
+      "name": "BFB 27 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:26|"
+    },
+    {
+      "name": "BFB 27 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:26|"
+    },
+    {
+      "name": "BFB 27 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:26|"
+    },
+    {
+      "name": "BFB 27 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:26|"
+    },
+    {
+      "name": "BFB 28 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:27|"
+    },
+    {
+      "name": "BFB 28 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:27|"
+    },
+    {
+      "name": "BFB 28 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:27|"
+    },
+    {
+      "name": "BFB 28 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:27|"
+    },
+    {
+      "name": "BFB 29 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:28|"
+    },
+    {
+      "name": "BFB 29 Challenge Start",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:28|"
+    },
+    {
+      "name": "BFB 29 Challenge End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:28|"
+    },
+    {
+      "name": "BFB 29 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:28|"
+    },
+    {
+      "name": "BFB 30 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:29|"
+    },
+    {
+      "name": "BFB 30 Video End",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:29|",
+      "victory": true
+    },
+    {
+      "name": "BFDI: TPOT 1 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDI: TPOT 1 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDI: TPOT 1 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDI: TPOT 1 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDI: TPOT 2 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:1|"
+    },
+    {
+      "name": "BFDI: TPOT 2 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:1|"
+    },
+    {
+      "name": "BFDI: TPOT 2 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:1|"
+    },
+    {
+      "name": "BFDI: TPOT 2 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:1|"
+    },
+    {
+      "name": "BFDI: TPOT 3 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:2|"
+    },
+    {
+      "name": "BFDI: TPOT 3 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:2|"
+    },
+    {
+      "name": "BFDI: TPOT 3 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:2|"
+    },
+    {
+      "name": "BFDI: TPOT 3 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:2|"
+    },
+    {
+      "name": "BFDI: TPOT 4 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:3|"
+    },
+    {
+      "name": "BFDI: TPOT 4 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:3|"
+    },
+    {
+      "name": "BFDI: TPOT 4 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:3|"
+    },
+    {
+      "name": "BFDI: TPOT 4 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:3|"
+    },
+    {
+      "name": "BFDI: TPOT 5 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:4|"
+    },
+    {
+      "name": "BFDI: TPOT 5 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:4|"
+    },
+    {
+      "name": "BFDI: TPOT 5 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:4|"
+    },
+    {
+      "name": "BFDI: TPOT 5 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:4|"
+    },
+    {
+      "name": "BFDI: TPOT 6 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:5|"
+    },
+    {
+      "name": "BFDI: TPOT 6 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:5|"
+    },
+    {
+      "name": "BFDI: TPOT 6 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:5|"
+    },
+    {
+      "name": "BFDI: TPOT 6 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:5|"
+    },
+    {
+      "name": "BFDI: TPOT 7 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:6|"
+    },
+    {
+      "name": "BFDI: TPOT 7 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:6|"
+    },
+    {
+      "name": "BFDI: TPOT 7 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:6|"
+    },
+    {
+      "name": "BFDI: TPOT 7 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:6|"
+    },
+    {
+      "name": "BFDI: TPOT 8 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:7|"
+    },
+    {
+      "name": "BFDI: TPOT 8 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:7|"
+    },
+    {
+      "name": "BFDI: TPOT 8 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:7|"
+    },
+    {
+      "name": "BFDI: TPOT 8 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:7|"
+    },
+    {
+      "name": "BFDI: TPOT 9 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:8|"
+    },
+    {
+      "name": "BFDI: TPOT 9 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:8|"
+    },
+    {
+      "name": "BFDI: TPOT 9 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:8|"
+    },
+    {
+      "name": "BFDI: TPOT 9 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:8|"
+    },
+    {
+      "name": "BFDI: TPOT 10 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:9|"
+    },
+    {
+      "name": "BFDI: TPOT 10 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:9|"
+    },
+    {
+      "name": "BFDI: TPOT 10 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:9|"
+    },
+    {
+      "name": "BFDI: TPOT 10 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:9|"
+    },
+    {
+      "name": "BFDI: TPOT 11 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:10|"
+    },
+    {
+      "name": "BFDI: TPOT 11 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:10|"
+    },
+    {
+      "name": "BFDI: TPOT 11 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:10|"
+    },
+    {
+      "name": "BFDI: TPOT 11 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:10|"
+    },
+    {
+      "name": "BFDI: TPOT 12 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:11|"
+    },
+    {
+      "name": "BFDI: TPOT 12 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:11|"
+    },
+    {
+      "name": "BFDI: TPOT 12 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:11|"
+    },
+    {
+      "name": "BFDI: TPOT 12 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:11|"
+    },
+    {
+      "name": "BFDI: TPOT 13 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:12|"
+    },
+    {
+      "name": "BFDI: TPOT 13 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:12|"
+    },
+    {
+      "name": "BFDI: TPOT 13 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:12|"
+    },
+    {
+      "name": "BFDI: TPOT 13 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:12|"
+    },
+    {
+      "name": "BFDI: TPOT 14 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:13|"
+    },
+    {
+      "name": "BFDI: TPOT 14 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:13|"
+    },
+    {
+      "name": "BFDI: TPOT 14 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:13|"
+    },
+    {
+      "name": "BFDI: TPOT 14 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:13|"
+    },
+    {
+      "name": "BFDI: TPOT 15 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:14|"
+    },
+    {
+      "name": "BFDI: TPOT 15 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:14|"
+    },
+    {
+      "name": "BFDI: TPOT 15 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:14|"
+    },
+    {
+      "name": "BFDI: TPOT 15 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:14|"
+    },
+    {
+      "name": "BFDI: TPOT 16 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:15|"
+    },
+    {
+      "name": "BFDI: TPOT 16 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:15|"
+    },
+    {
+      "name": "BFDI: TPOT 16 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:15|"
+    },
+    {
+      "name": "BFDI: TPOT 16 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:15|"
+    },
+    {
+      "name": "BFDI: TPOT 17 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:16|"
+    },
+    {
+      "name": "BFDI: TPOT 17 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:16|"
+    },
+    {
+      "name": "BFDI: TPOT 17 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:16|"
+    },
+    {
+      "name": "BFDI: TPOT 17 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:16|"
+    },
+    {
+      "name": "BFDI: TPOT 18 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:17|"
+    },
+    {
+      "name": "BFDI: TPOT 18 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:17|"
+    },
+    {
+      "name": "BFDI: TPOT 18 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:17|"
+    },
+    {
+      "name": "BFDI: TPOT 18 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:17|"
+    },
+    {
+      "name": "BFDI: TPOT 19 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:18|"
+    },
+    {
+      "name": "BFDI: TPOT 19 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:18|"
+    },
+    {
+      "name": "BFDI: TPOT 19 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:18|"
+    },
+    {
+      "name": "BFDI: TPOT 19 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:18|"
+    },
+    {
+      "name": "BFDI: TPOT 20 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:19|"
+    },
+    {
+      "name": "BFDI: TPOT 21 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:20|"
+    },
+    {
+      "name": "BFDI: TPOT 22 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:21|"
+    },
+    {
+      "name": "BFDI: TPOT 22 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:21|"
+    },
+    {
+      "name": "BFDI: TPOT 22 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:21|"
+    },
+    {
+      "name": "BFDI: TPOT 22 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:21|"
+    },
+    {
+      "name": "BFDI: TPOT 23 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:22|"
+    },
+    {
+      "name": "BFDI: TPOT 23 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:22|"
+    },
+    {
+      "name": "BFDI: TPOT 23 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:22|"
+    },
+    {
+      "name": "BFDI: TPOT 24 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:23|"
+    },
+    {
+      "name": "BFDI: TPOT 25 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:24|"
+    },
+    {
+      "name": "BFDI: TPOT 25 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:24|"
+    },
+    {
+      "name": "BFDI: TPOT 26 Cake At Stake",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:25|"
+    },
+    {
+      "name": "BFDI: TPOT 26 Challenge Start",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:25|"
+    },
+    {
+      "name": "BFDI: TPOT 26 Challenge End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:25|"
+    },
+    {
+      "name": "BFDI: TPOT 26 Video End",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "|Progressive BFDI TPOT Episode:25|",
+      "victory": true
+    },
+    {
+      "name": "BFDIE 1 Challenge Start",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDIE 1 Challenge End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDIE 1 Video End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDIE 2 Challenge Start",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:1|"
+    },
+    {
+      "name": "BFDIE 2 Challenge End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:1|"
+    },
+    {
+      "name": "BFDIE 2 Video End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:1|"
+    },
+    {
+      "name": "BFDIE 3 Challenge Start",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:2|"
+    },
+    {
+      "name": "BFDIE 3 Challenge End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:2|"
+    },
+    {
+      "name": "BFDIE 3 Video End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:2|"
+    },
+    {
+      "name": "BFDIE 4 Challenge Start",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:3|"
+    },
+    {
+      "name": "BFDIE 4 Challenge End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:3|"
+    },
+    {
+      "name": "BFDIE 4 Video End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:3|"
+    },
+    {
+      "name": "BFDIE 5 Challenge Start",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:4|"
+    },
+    {
+      "name": "BFDIE 5 Challenge End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:4|"
+    },
+    {
+      "name": "BFDIE 5 Video End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:4|"
+    },
+    {
+      "name": "BFDIE 6 Challenge Start",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:5|"
+    },
+    {
+      "name": "BFDIE 6 Challenge End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:5|"
+    },
+    {
+      "name": "BFDIE 6 Video End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:5|"
+    },
+    {
+      "name": "BFDIE 7 Challenge Start",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:6|"
+    },
+    {
+      "name": "BFDIE 7 Challenge End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:6|"
+    },
+    {
+      "name": "BFDIE 7 Video End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:6|"
+    },
+    {
+      "name": "BFDIE 8 Challenge Start",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:7|"
+    },
+    {
+      "name": "BFDIE 8 Challenge End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:7|"
+    },
+    {
+      "name": "BFDIE 8 Video End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:7|"
+    },
+    {
+      "name": "BFDIE 9 Challenge Start",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:8|"
+    },
+    {
+      "name": "BFDIE 9 Challenge End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:8|"
+    },
+    {
+      "name": "BFDIE 9 Video End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:8|"
+    },
+    {
+      "name": "BFDIE 10 Challenge Start",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:9|"
+    },
+    {
+      "name": "BFDIE 10 Challenge End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:9|"
+    },
+    {
+      "name": "BFDIE 10 Video End",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "|Progressive BFDIE Episode:9|"
+    },
+    {
+      "name": "BFDIA 5b Level 1 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDIA 5b Level 1 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "BFDIA 5b Level 2 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:1|"
+    },
+    {
+      "name": "BFDIA 5b Level 2 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:1|"
+    },
+    {
+      "name": "BFDIA 5b Level 3 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:2|"
+    },
+    {
+      "name": "BFDIA 5b Level 3 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:2|"
+    },
+    {
+      "name": "BFDIA 5b Level 4 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:3|"
+    },
+    {
+      "name": "BFDIA 5b Level 4 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:3|"
+    },
+    {
+      "name": "BFDIA 5b Level 5 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:4|"
+    },
+    {
+      "name": "BFDIA 5b Level 5 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:4|"
+    },
+    {
+      "name": "BFDIA 5b Level 6 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:5|"
+    },
+    {
+      "name": "BFDIA 5b Level 6 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:5|"
+    },
+    {
+      "name": "BFDIA 5b Level 7 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:6|"
+    },
+    {
+      "name": "BFDIA 5b Level 7 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:6|"
+    },
+    {
+      "name": "BFDIA 5b Level 8 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:7|"
+    },
+    {
+      "name": "BFDIA 5b Level 8 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:7|"
+    },
+    {
+      "name": "BFDIA 5b Level 9 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:8|"
+    },
+    {
+      "name": "BFDIA 5b Level 9 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:8|"
+    },
+    {
+      "name": "BFDIA 5b Level 10 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:9|"
+    },
+    {
+      "name": "BFDIA 5b Level 10 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:9|"
+    },
+    {
+      "name": "BFDIA 5b Level 11 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:10|"
+    },
+    {
+      "name": "BFDIA 5b Level 11 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:10|"
+    },
+    {
+      "name": "BFDIA 5b Level 12 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:11|"
+    },
+    {
+      "name": "BFDIA 5b Level 12 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:11|"
+    },
+    {
+      "name": "BFDIA 5b Level 13 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:12|"
+    },
+    {
+      "name": "BFDIA 5b Level 13 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:12|"
+    },
+    {
+      "name": "BFDIA 5b Level 14 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:13|"
+    },
+    {
+      "name": "BFDIA 5b Level 14 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:13|"
+    },
+    {
+      "name": "BFDIA 5b Level 15 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:14|"
+    },
+    {
+      "name": "BFDIA 5b Level 15 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:14|"
+    },
+    {
+      "name": "BFDIA 5b Level 16 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:15|"
+    },
+    {
+      "name": "BFDIA 5b Level 16 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:15|"
+    },
+    {
+      "name": "BFDIA 5b Level 17 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:16|"
+    },
+    {
+      "name": "BFDIA 5b Level 17 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:16|"
+    },
+    {
+      "name": "BFDIA 5b Level 18 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:17|"
+    },
+    {
+      "name": "BFDIA 5b Level 18 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:17|"
+    },
+    {
+      "name": "BFDIA 5b Level 19 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:18|"
+    },
+    {
+      "name": "BFDIA 5b Level 19 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:18|"
+    },
+    {
+      "name": "BFDIA 5b Level 20 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:19|"
+    },
+    {
+      "name": "BFDIA 5b Level 20 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:19|"
+    },
+    {
+      "name": "BFDIA 5b Level 21 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:20|"
+    },
+    {
+      "name": "BFDIA 5b Level 21 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:20|"
+    },
+    {
+      "name": "BFDIA 5b Level 22 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:21|"
+    },
+    {
+      "name": "BFDIA 5b Level 22 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:21|"
+    },
+    {
+      "name": "BFDIA 5b Level 23 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:22|"
+    },
+    {
+      "name": "BFDIA 5b Level 23 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:22|"
+    },
+    {
+      "name": "BFDIA 5b Level 24 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:23|"
+    },
+    {
+      "name": "BFDIA 5b Level 24 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:23|"
+    },
+    {
+      "name": "BFDIA 5b Level 25 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:24|"
+    },
+    {
+      "name": "BFDIA 5b Level 25 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:24|"
+    },
+    {
+      "name": "BFDIA 5b Level 26 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:25|"
+    },
+    {
+      "name": "BFDIA 5b Level 26 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:25|"
+    },
+    {
+      "name": "BFDIA 5b Level 27 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:26|"
+    },
+    {
+      "name": "BFDIA 5b Level 27 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:26|"
+    },
+    {
+      "name": "BFDIA 5b Level 28 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:27|"
+    },
+    {
+      "name": "BFDIA 5b Level 28 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:27|"
+    },
+    {
+      "name": "BFDIA 5b Level 29 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:28|"
+    },
+    {
+      "name": "BFDIA 5b Level 29 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:28|"
+    },
+    {
+      "name": "BFDIA 5b Level 30 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:29|"
+    },
+    {
+      "name": "BFDIA 5b Level 30 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:29|"
+    },
+    {
+      "name": "BFDIA 5b Level 31 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:30|"
+    },
+    {
+      "name": "BFDIA 5b Level 31 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:30|"
+    },
+    {
+      "name": "BFDIA 5b Level 32 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:31|"
+    },
+    {
+      "name": "BFDIA 5b Level 32 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:31|"
+    },
+    {
+      "name": "BFDIA 5b Level 33 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:32|"
+    },
+    {
+      "name": "BFDIA 5b Level 33 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:32|"
+    },
+    {
+      "name": "BFDIA 5b Level 34 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:33|"
+    },
+    {
+      "name": "BFDIA 5b Level 34 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:33|"
+    },
+    {
+      "name": "BFDIA 5b Level 35 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:34|"
+    },
+    {
+      "name": "BFDIA 5b Level 35 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:34|"
+    },
+    {
+      "name": "BFDIA 5b Level 36 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:35|"
+    },
+    {
+      "name": "BFDIA 5b Level 36 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:35|"
+    },
+    {
+      "name": "BFDIA 5b Level 37 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:36|"
+    },
+    {
+      "name": "BFDIA 5b Level 37 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:36|"
+    },
+    {
+      "name": "BFDIA 5b Level 38 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:37|"
+    },
+    {
+      "name": "BFDIA 5b Level 38 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:37|"
+    },
+    {
+      "name": "BFDIA 5b Level 39 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:38|"
+    },
+    {
+      "name": "BFDIA 5b Level 39 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:38|"
+    },
+    {
+      "name": "BFDIA 5b Level 40 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:39|"
+    },
+    {
+      "name": "BFDIA 5b Level 40 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:39|"
+    },
+    {
+      "name": "BFDIA 5b Level 41 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:40|"
+    },
+    {
+      "name": "BFDIA 5b Level 41 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:40|"
+    },
+    {
+      "name": "BFDIA 5b Level 42 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:41|"
+    },
+    {
+      "name": "BFDIA 5b Level 42 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:41|"
+    },
+    {
+      "name": "BFDIA 5b Level 43 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:42|"
+    },
+    {
+      "name": "BFDIA 5b Level 43 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:42|"
+    },
+    {
+      "name": "BFDIA 5b Level 44 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:43|"
+    },
+    {
+      "name": "BFDIA 5b Level 44 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:43|"
+    },
+    {
+      "name": "BFDIA 5b Level 45 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:44|"
+    },
+    {
+      "name": "BFDIA 5b Level 45 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:44|"
+    },
+    {
+      "name": "BFDIA 5b Level 46 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:45|"
+    },
+    {
+      "name": "BFDIA 5b Level 46 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:45|"
+    },
+    {
+      "name": "BFDIA 5b Level 47 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:46|"
+    },
+    {
+      "name": "BFDIA 5b Level 47 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:46|"
+    },
+    {
+      "name": "BFDIA 5b Level 48 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:47|"
+    },
+    {
+      "name": "BFDIA 5b Level 48 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:47|"
+    },
+    {
+      "name": "BFDIA 5b Level 49 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:48|"
+    },
+    {
+      "name": "BFDIA 5b Level 49 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:48|"
+    },
+    {
+      "name": "BFDIA 5b Level 50 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:49|"
+    },
+    {
+      "name": "BFDIA 5b Level 50 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:49|"
+    },
+    {
+      "name": "BFDIA 5b Level 51 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:50|"
+    },
+    {
+      "name": "BFDIA 5b Level 51 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:50|"
+    },
+    {
+      "name": "BFDIA 5b Level 52 Level Complete",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:51|"
+    },
+    {
+      "name": "BFDIA 5b Level 52 Win Token",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "|Progressive BFDIA 5b Level Unlock:51|"
+    }
+  ]
+}

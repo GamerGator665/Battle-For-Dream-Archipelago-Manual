@@ -1,0 +1,135 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+  "data": [
+    {
+      "count": 1,
+      "name": "BFDIA Unlock",
+      "category": [
+        "Seasons"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "BFB Unlock",
+      "category": [
+        "Seasons"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "IDFB Unlock",
+      "category": [
+        "Seasons"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "TPOT Unlock",
+      "category": [
+        "Seasons"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "BFDIE Unlock",
+      "category": [
+        "Seasons"
+      ],
+      "progression": true
+    },
+    {
+      "count": "25",
+      "name": "Progressive BFDI Episode",
+      "category": [
+        "Progressive Episode Unlocks"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "category": [
+        "Speed"
+      ],
+      "name": "1.5x Speed",
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "2x Speed",
+      "category": [
+        "Speed"
+      ],
+      "useful": true
+    },
+    {
+      "count": "27",
+      "name": "Progressive BFDIA Episode",
+      "category": [
+        "Progressive Episode Unlocks"
+      ],
+      "progression": true
+    },
+    {
+      "count": "29",
+      "name": "Progressive BFB Episode",
+      "category": [
+        "Progressive Episode Unlocks"
+      ],
+      "progression": true
+    },
+    {
+      "count": "25",
+      "name": "Progressive BFDI TPOT Episode",
+      "category": [
+        "Progressive Episode Unlocks"
+      ],
+      "progression": true
+    },
+    {
+      "count": "9",
+      "name": "Progressive BFDIE Episode",
+      "category": [
+        "Progressive Episode Unlocks"
+      ],
+      "progression": true
+    },
+    {
+      "count": "150",
+      "name": "Team Swap",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": "75",
+      "name": "Listen to Hey Two!",
+      "category": [],
+      "trap": true
+    },
+    {
+      "count": "35",
+      "name": "Listen to Isn't That What Foes Are For?",
+      "category": [],
+      "trap": true
+    },
+    {
+      "count": 1,
+      "name": "BFDIA 5b Unlock",
+      "category": [
+        "5b"
+      ],
+      "progression": true
+    },
+    {
+      "count": "52",
+      "name": "Progressive BFDIA 5b Level Unlock",
+      "category": [
+        "5b"
+      ],
+      "progression": true
+    }
+  ]
+}

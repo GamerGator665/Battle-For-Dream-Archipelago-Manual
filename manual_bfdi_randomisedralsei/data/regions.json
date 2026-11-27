@@ -1,0 +1,38 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+  "BFDI": {
+    "connects_to": [],
+    "requires": "",
+    "starting": true
+  },
+  "BFDIA": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "|BFDIA Unlock|"
+  },
+  "BFB": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "|BFB Unlock|"
+  },
+  "BFDI: TPOT": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "|TPOT Unlock|"
+  },
+  "IDFB": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "|IDFB Unlock|"
+  },
+  "BFDIE": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "|BFDIE Unlock|"
+  },
+  "BFDIA 5b": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "|BFDIA 5b Unlock|"
+  }
+}
