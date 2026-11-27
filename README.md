@@ -9,7 +9,7 @@ You get checks by...
 
 ### Okay, what checks does the game receive?
 The game recieves...
- - Filler (being a Team Swap)
+ - Filler (being a Team Swap or Win Token)
  - Traps (being forced to listen to a BFDI song before proceeding)
  - BFDIA 5b Unlock
  - Season Unlocks
