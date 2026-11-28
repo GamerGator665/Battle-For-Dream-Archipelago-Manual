@@ -166,7 +166,7 @@ class ManualContext(SuperContext):
             await super(ManualContext, self).server_auth(password_requested)
 
         game_name = self.ui.game_bar_text.text
-        if "Manual_" not in game_name and not game_name.endswith("(Manual)"):
+        if "Manual_" not in game_name:
             raise Exception("The Manual client can only be used for Manual games.")
 
         self.game = self.ui.game_bar_text.text
