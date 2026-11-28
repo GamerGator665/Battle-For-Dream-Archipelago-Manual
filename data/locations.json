@@ -1554,6 +1554,7 @@
         "IDFB"
       ],
       "requires": ""
+      "victory": true
     },
     {
       "name": "BFB 1 Cake At Stake",
@@ -3420,6 +3421,7 @@
         "BFDIE"
       ],
       "requires": "|Progressive BFDIE Episode:9|"
+      "victory": true
     },
     {
       "name": "BFDIA 5b Level 1 Level Complete",
@@ -4244,6 +4246,7 @@
         "BFDIA 5b"
       ],
       "requires": "|Progressive BFDIA 5b Level Unlock:51|"
+      "victory": true
     },
     {
       "name": "BFDIA 5b Level 52 Win Token",
