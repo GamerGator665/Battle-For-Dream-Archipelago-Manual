@@ -31,7 +31,7 @@
             "description": "This toggle was brought to you by Blocky's Funny Doings... International. ",
             "type": "Toggle",
             "default": false,
-            "group": "Example Options"
+            "group": "Options"
         },
         "starting_series":{
             "display_name": "Starting Series",
@@ -50,7 +50,7 @@
              },
             "default": 0,
             "allow_custom_value": false,
-            "group": "Example Options"
+            "group": "Options"
         },
 
         "DLC_enabled":{

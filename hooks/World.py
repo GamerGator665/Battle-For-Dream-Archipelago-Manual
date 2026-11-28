@@ -79,7 +79,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 # The item pool after starting items are processed but before filler is added, in case you want to see the raw item pool at that stage
 def before_create_items_filler(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
     # We want to remove the season of which is selected as the starting season. As such, each season needs an identifier.
-    IDENTS = ["BFDI", "BFDIA", "IDFB", "BFB", "BFDI TPOT", "BFDIE"] # The list starts at an index of 0, allowing starting_season to point to a specific index.
+    IDENTS = ["BFDI", "BFDIA", "IDFB", "BFB", "TPOT", "BFDIE"] # The list starts at an index of 0, allowing starting_season to point to a specific index.
 
     # We also need to get the value of "starting_season".
     starting_season = world.options.starting_series.value # Default: 0
