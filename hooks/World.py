@@ -78,17 +78,30 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 
 # The item pool after starting items are processed but before filler is added, in case you want to see the raw item pool at that stage
 def before_create_items_filler(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
-    # Use this hook to remove items from the item pool
-    itemNamesToRemove: list[str] = [] # List of item names
+    # We want to remove the season of which is selected as the starting season. As such, each season needs an identifier.
+    IDENTS = ["BFDI", "BFDIA", "IDFB", "BFB", "BFDI TPOT", "BFDIE"] # The list starts at an index of 0, allowing starting_season to point to a specific index.
 
-    # Add your code here to calculate which items to remove.
-    #
-    # Because multiple copies of an item can exist, you need to add an item name
-    # to the list multiple times if you want to remove multiple copies of it.
+    # We also need to get the value of "starting_season".
+    starting_season = world.options.starting_series.value # Default: 0
+
+    # We need to identify which season is being removed from the starting pool and added to starting inventory.
+    startingSeasonName = IDENTS[starting_season]
+    startingSeasonCheckName = str(f'{startingSeasonName} Unlock')
+
+    # Keeping default code as normal for help if I need it later.
+    itemNamesToRemove = []
 
     for itemName in itemNamesToRemove:
         item = next(i for i in item_pool if i.name == itemName)
         remove_specific_item(item_pool, item)
+
+    # I want starting_season to also be the starting season unlock, so I must push it to the pre-collected pool.
+    startingSeasonToGive = next(i for i in item_pool if i.name == startingSeasonCheckName)
+    multiworld.push_precollected(startingSeasonToGive)
+
+    # I also need to remove the starting season from the item pool.
+    item_pool.remove(startingSeasonToGive)
+
 
     return item_pool
 

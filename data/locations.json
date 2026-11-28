@@ -1553,7 +1553,7 @@
       "category": [
         "IDFB"
       ],
-      "requires": ""
+      "requires": "",
       "victory": true
     },
     {
@@ -3420,7 +3420,7 @@
       "category": [
         "BFDIE"
       ],
-      "requires": "|Progressive BFDIE Episode:9|"
+      "requires": "|Progressive BFDIE Episode:9|",
       "victory": true
     },
     {
@@ -4245,7 +4245,7 @@
       "category": [
         "BFDIA 5b"
       ],
-      "requires": "|Progressive BFDIA 5b Level Unlock:51|"
+      "requires": "|Progressive BFDIA 5b Level Unlock:51|",
       "victory": true
     },
     {

@@ -37,17 +37,15 @@
             "display_name": "Starting Series",
             "type": "Choice",
             "description": [
-                "This is a Choice",
-                "Let the user pick from a list of values",
-                "allow_custom_value let a player define their own text value",
-                "Currently the only use for Choice in Manual outside of hooks is the goal"
+                "This setting allows the user to choose a season to start with.",
+                "Please note: I advise against using IDFB as Starting Series, as it will probably lead to an almost instant BK."
             ],
             "values": {
                 "BFDI":0,
                 "BFDIA":1,
                 "IDFB":2,
-                "BFB":3
-                "BFDI:TPOT":4
+                "BFB":3,
+                "BFDI: TPOT":4,
                 "BFDIE":5
              },
             "default": 0,
