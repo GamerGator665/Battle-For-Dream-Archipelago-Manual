@@ -1933,14 +1933,6 @@
       "requires": "|Progressive BFB Episode:12|"
     },
     {
-      "name": "BFB 13 Challenge End",
-      "region": "BFB",
-      "category": [
-        "BFB"
-      ],
-      "requires": "|Progressive BFB Episode:12|"
-    },
-    {
       "name": "BFB 13 Video End",
       "region": "BFB",
       "category": [
@@ -1949,15 +1941,7 @@
       "requires": "|Progressive BFB Episode:12|"
     },
     {
-      "name": "BFB 14 Cake At Stake",
-      "region": "BFB",
-      "category": [
-        "BFB"
-      ],
-      "requires": "|Progressive BFB Episode:13|"
-    },
-    {
-      "name": "BFB 14 Challenge Start",
+      "name": "BFB 14 Challenge End",
       "region": "BFB",
       "category": [
         "BFB"
@@ -1974,6 +1958,14 @@
     },
     {
       "name": "BFB 15 Cake At Stake",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "|Progressive BFB Episode:14|"
+    },
+    {
+      "name": "BFB 15 Challenge Start",
       "region": "BFB",
       "category": [
         "BFB"
