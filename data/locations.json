@@ -1557,14 +1557,6 @@
       "victory": true
     },
     {
-      "name": "BFB 1 Cake At Stake",
-      "region": "BFB",
-      "category": [
-        "BFB"
-      ],
-      "requires": ""
-    },
-    {
       "name": "BFB 1 Challenge Start",
       "region": "BFB",
       "category": [
