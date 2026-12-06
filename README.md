@@ -19,5 +19,5 @@ The game recieves...
 ### How can I help?
 You can...
  - Suggest and make pull requests to the Github of the apworld.
- - Make a suggestion in this thread.
+ - Make a suggestion in this world's thread on the Manual for Archipelago discord server.
  - Ping me to mention any logic fumbles I may have made. A lot of this was automation of [SEASON] [EPISODE] [LOCATION], so I MAY have missed something that needed to be deleted.
