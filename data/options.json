@@ -28,7 +28,7 @@
         },
         "Example_Toggle":{
             "display_name": "super useful toggle so ha",
-            "description": "This toggle was brought to you by Blocky's Funny Doings... International. ",
+            "description": "This toggle was brought to you by Blocky's Funny Doings... International. The option itself changes NOTHING.",
             "type": "Toggle",
             "default": false,
             "group": "Basic Options"
@@ -52,17 +52,54 @@
             "allow_custom_value": false,
             "group": "Basic Options"
         },
-
-        "DLC_enabled":{
-            "display_name": "silly useless toggle so ha",
-            "description": "This toggle was brought to you by Blocky's Funny Doings... International. ",
+        "teamswaps":{
+            "display_name": "Teamswap Sanity",
             "type": "Toggle",
-            "visibility": [
-                "simple_ui",
-                "complex_ui",
-                "template"
+            "default": false,
+            "description": [
+                "This option allows the user to enable extra checks for Two's Team Swaps during Battle For Dream Island: The Power Of Two!",
+                "Currently non-functional."
             ],
-            "default": true
+            "group": "Extra Sanities"
+        },
+        "jingles":{
+            "display_name": "Jingle Sanity",
+            "type": "Choice",
+            "default": 0,
+            "description": [
+                "This option allows the user to enable extra checks for jingles!",
+                "None: Adds no additional checks.",
+                "Teams: Adds checks for the formation of a team with a jingle.",
+                "Cake At Stake (First Time Hearing Jingle): Adds checks for the first time you hear a specific Cake At Stake jingle.",
+                "Cake At Stake (All Jingles): Adds an extra check per Cake At Stake.",
+                "Teams And Cake At Stake (First Time Hearing Jingle): Adds checks for the formation of a team with a jingle and the first time you hear a specific Cake At Stake jingle.",
+                "Teams And Cake At Stake (All Jingles): Adds an extra check per Cake At Stake and per formation of a team with a jingle.",
+                "NOTE: 'Hey Two!' is counted as a jingle despite being a song.",
+                "It also does not count when traps are triggered to listen to Hey Two!",
+                "Currently non-functional."
+            ],
+            "values": {
+                "None":0,
+                "Teams":1,
+                "Cake At Stake (First Time Hearing Jingle)":2,
+                "Cake At Stake (All Jingles)":3,
+                "Teams And Cake At Stake (First Time Hearing Jingle)":4,
+                "Teams And Cake At Stake (All Jingles)":5
+            },
+            "group": "Extra Sanities"
+        },
+        "bonus_items_per_season":{
+            "display_name": "Bonus Locations Upon Season Completed",
+            "type": "Range",
+            "default": 1,
+            "range_end": 20,
+            "range_start": 1,
+            "description": [
+                "Determines how many bonus locations are granted per season completion.",
+                "Minimum is 1, as the season completion grants that season's respective 'Season Key'.",
+                "Currently non-functional."
+            ],
+            "group": "Extra Sanities"
         }
     }
 }

@@ -138,6 +138,62 @@
         "5b"
       ],
       "progression": true
+    },
+    {
+      "count": 1,
+      "name": "BFDI Completion Key",
+      "category": [
+        "Keys"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "BFDIA Completion Key",
+      "category": [
+        "Keys"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "IDFB Completion Key",
+      "category": [
+        "Keys"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "BFDIA 5b Completion Key",
+      "category": [
+        "Keys"
+      ],
+      "progression": true
+    },
+        {
+      "count": 1,
+      "name": "BFB Completion Key",
+      "category": [
+        "Keys"
+      ],
+      "progression": true
+    },
+        {
+      "count": 1,
+      "name": "BFDI TPOT Completion Key",
+      "category": [
+        "Keys"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "BFDIE Completion Key",
+      "category": [
+        "Keys"
+      ],
+      "progression": true
     }
   ]
 }

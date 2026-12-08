@@ -784,6 +784,15 @@
         "BFDI"
       ],
       "requires": "|Progressive BFDI Episode:25|",
+      "place_item": ["BFDI Completion Key"]
+    },
+    {
+      "name": "BFDI Complete! (If Goal)",
+      "region": "BFDI",
+      "category": [
+        "BFDI"
+      ],
+      "requires": "BFDI Completion Key",
       "victory": true
     },
     {
@@ -1545,6 +1554,15 @@
         "BFDIA"
       ],
       "requires": "|Progressive BFDIA Episode:27|",
+      "place_item": ["BFDIA Completion Key"]
+    },
+    {
+      "name": "BFDIA Complete! (If Goal)",
+      "region": "BFDIA",
+      "category": [
+        "BFDIA"
+      ],
+      "requires": "BFDIA Completion Key",
       "victory": true
     },
     {
@@ -1555,6 +1573,15 @@
       ],
       "requires": "",
       "victory": true
+    },
+    { 
+      "name": "IDFB 1 Video End (Failsafe)",
+      "region": "IDFB",
+      "category": [
+        "IDFB"
+      ],
+      "requires": "",
+      "victory": false
     },
     {
       "name": "BFB 1 Cake At Stake",
@@ -2443,6 +2470,15 @@
         "BFB"
       ],
       "requires": "|Progressive BFB Episode:29|",
+      "place_item": ["BFB Completion Key"]
+    },
+    {
+      "name": "BFB Complete! (If Goal)",
+      "region": "BFB",
+      "category": [
+        "BFB"
+      ],
+      "requires": "BFB Completion Key",
       "victory": true
     },
     {
@@ -3180,6 +3216,15 @@
         "BFDI: TPOT"
       ],
       "requires": "|Progressive BFDI TPOT Episode:25|",
+      "place_item": ["BFDI TPOT Completion Key"]
+    },
+    {
+      "name": "BFDI: TPOT Complete! (If Goal)",
+      "region": "BFDI: TPOT",
+      "category": [
+        "BFDI: TPOT"
+      ],
+      "requires": "BFDI TPOT Completion Key",
       "victory": true
     },
     {
@@ -3421,6 +3466,15 @@
         "BFDIE"
       ],
       "requires": "|Progressive BFDIE Episode:9|",
+      "place_item": ["BFDIE Completion Key"]
+    },
+    {
+      "name": "BFDIE Complete! (If Goal)",
+      "region": "BFDIE",
+      "category": [
+        "BFDIE"
+      ],
+      "requires": "BFDIE Completion Key",
       "victory": true
     },
     {
@@ -4246,6 +4300,15 @@
         "BFDIA 5b"
       ],
       "requires": "|Progressive BFDIA 5b Level Unlock:51|",
+      "place_item": ["BFDIA 5b Completion Key"]
+    },
+    {
+      "name": "BFDIA 5b Complete! (If Goal)",
+      "region": "BFDIA 5b",
+      "category": [
+        "BFDIA 5b"
+      ],
+      "requires": "BFDIA 5b Completion Key",
       "victory": true
     },
     {
